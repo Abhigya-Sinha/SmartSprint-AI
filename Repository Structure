@@ -1,0 +1,25 @@
+smartsprint-ai/
+├── server/
+│   ├── routes/
+│   │   └── prioritize.js
+│   ├── services/
+│   │   └── llmPlannerService.js
+│   ├── .env.example
+│   ├── index.js
+│   └── package.json
+├── client/
+│   ├── public/
+│   │   └── index.html
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── BacklogForm.jsx
+│   │   │   └── PrioritizedList.jsx
+│   │   ├── services/
+│   │   │   └── plannerApi.js
+│   │   ├── styles/
+│   │   │   └── sprint.css
+│   │   ├── App.jsx
+│   │   └── index.js
+│   └── package.json
+├── .gitignore
+└── README.md
